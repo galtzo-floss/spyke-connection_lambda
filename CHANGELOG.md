@@ -51,15 +51,15 @@ Please file a bug if you notice a violation of semantic versioning.
   setup-ruby-flash planning and can prepare appraisal-only jobs without
   installing the main Gemfile bundle.
 
-- [kc] kettle-jem/prepare: updated 30 project files:
+- [kc] kettle-jem/prepare: updated 30 project files since the last release:
   - configuration (2)
   - dependencies (28)
 
-- [kc] kettle-jem/template: updated 48 project files:
-  - code and tests (2)
-  - dependencies (8)
+- [kc] kettle-jem/template: updated 52 project files since the last release:
+  - code and tests (3)
+  - dependencies (10)
   - documentation (2)
-  - other (5)
+  - other (6)
   - workflows (31)
 
 ### Deprecated
