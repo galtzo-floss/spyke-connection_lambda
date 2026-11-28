@@ -707,7 +707,7 @@ DEPENDENCIES
   mocha
   multi_json
   mutex_m (~> 0.2)
-  nomono (~> 1.1, >= 1.1.18)
+  nomono (~> 1.1, >= 1.1.19)
   ostruct (~> 0.6, >= 0.6.1)
   pry
   rake (~> 13.0)
