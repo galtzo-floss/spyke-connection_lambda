@@ -51,13 +51,13 @@ Please file a bug if you notice a violation of semantic versioning.
   setup-ruby-flash planning and can prepare appraisal-only jobs without
   installing the main Gemfile bundle.
 
-- [kc] kettle-jem/template: updated 78 project files since the last release:
+- [kc] kettle-jem/template: updated 83 project files since the last release:
   - code and tests (3)
   - configuration (2)
   - dependencies (32)
-  - documentation (2)
-  - other (8)
-  - workflows (31)
+  - documentation (3)
+  - other (11)
+  - workflows (32)
 
 - kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
   badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
