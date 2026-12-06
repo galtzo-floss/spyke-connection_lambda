@@ -70,9 +70,32 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/pboling/spyke-connection_lambda/v1.0.0...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/galtzo-floss/spyke-connection_lambda/compare/v1.0.1...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
+
+<h3 id="changed">Changed</h3>
+
+<h3 id="deprecated">Deprecated</h3>
+
+<h3 id="removed">Removed</h3>
+
+<h3 id="fixed">Fixed</h3>
+
+<h3 id="security">Security</h3>
+
+<h2 id="101---2026-12-06">
+<a href="https://github.com/galtzo-floss/spyke-connection_lambda/compare/v1.0.0...v1.0.1">1.0.1</a> - 2026-12-06</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/galtzo-floss/spyke-connection_lambda/releases/tag/v1.0.1">v1.0.1</a>
+</li>
+  <li>COVERAGE: 100.00% – 29/29 lines in 2 files</li>
+  <li>BRANCH COVERAGE: 100.00% – 4/4 branches in 2 files</li>
+  <li>77.78% documented</li>
+</ul>
+
+<h3 id="added-1">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-005 - README Support &amp; Community links now<br>
@@ -80,11 +103,19 @@ include RubyForum.</li>
   <li>kettle-jem-template-20260726-001 - Projects now include YARD lint<br>
 configuration and documentation dependencies so documentation issues fail<br>
 before generated docs are refreshed.</li>
-  <li>kettle-jem-template-20260727-001 - Spec harness documentation now lists the<br>
-RSpec helpers provided by <code>kettle-test</code>.</li>
+  <li>
+    <p>kettle-jem-template-20260727-001 - Spec harness documentation now lists the<br>
+RSpec helpers provided by <code>kettle-test</code>.</p>
+  </li>
+  <li>kettle-jem-template-20260913-001 - Templating now also surfaces a review<br>
+entry in <code>dependency_conflicts.resolve</code> when a direct development<br>
+dependency doesn’t support one or more of this project’s declared<br>
+<code>engines:</code> and has no template-managed modular home (e.g. <code>sqlite3</code> on<br>
+<code>jruby</code>). Review each entry and pick a resolution per the project’s own<br>
+engine support needs.</li>
 </ul>
 
-<h3 id="changed">Changed</h3>
+<h3 id="changed-1">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260716-002 - Gemspecs now ship fewer repository-only<br>
@@ -103,24 +134,46 @@ use ClickGems instead of BestGems.</p>
 setup-ruby-flash planning and can prepare appraisal-only jobs without<br>
 installing the main Gemfile bundle.</p>
   </li>
-  <li>[kc] kettle-jem/prepare: updated 8 project files:
+  <li>[kc] kettle-jem/template: updated 83 project files since the last release:
     <ul>
-      <li>dependencies (8)</li>
+      <li>code and tests (3)</li>
+      <li>configuration (2)</li>
+      <li>dependencies (32)</li>
+      <li>documentation (3)</li>
+      <li>other (11)</li>
+      <li>workflows (32)</li>
     </ul>
   </li>
-  <li>[kc] kettle-jem/template: updated 4 project files:
-    <ul>
-      <li>dependencies (3)</li>
-      <li>other (1)</li>
-    </ul>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</li>
+  <li>
+    <p>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</p>
   </li>
+  <li>
+    <p>kettle-jem-template-20261204-001 - Documented the <code>autoload</code> library-loading<br>
+convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code>require_relative</code> exception in <code>AGENTS.md</code>.</p>
+  </li>
+  <li>kettle-jem-template-20261204-002 - Gated the <code>AGENTS.md</code> <code>autoload</code> loading<br>
+guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending eager <code>require_relative</code> (<code>require</code> on <code>&lt; 1.9.2</code>) for multi-threaded <code>&lt; 3.2</code> or TruffleRuby libraries.</li>
 </ul>
 
-<h3 id="deprecated">Deprecated</h3>
+<h3 id="removed-1">Removed</h3>
 
-<h3 id="removed">Removed</h3>
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
 
-<h3 id="fixed">Fixed</h3>
+<h3 id="fixed-1">Fixed</h3>
 
 <ul>
   <li>
@@ -165,16 +218,13 @@ before the test suite starts.</li>
   <li>kettle-jem-template-20260728-004 - Generated dep-heads workflows now use the<br>
 setup-ruby Bundler install path for direct appraisal Gemfiles, avoiding rv<br>
 lockfile parser failures on Git and path dependencies.</li>
-  <li>kettle-jem-template-20260729-001 - Generated JRuby 9.4 workflows now use the<br>
-legacy manual bundle install path, avoiding setup-time Bundler full-index<br>
-failures against <code>gem.coop</code>.</li>
 </ul>
-
-<h3 id="security">Security</h3>
 
 <h2 id="100---2024-03-23">
 <a href="https://github.com/pboling/spyke-connection_lambda/compare/53dee360b49a8d8cf70535220c1793b312fa538d...v1.0.0">1.0.0</a> - 2024-03-23</h2>
-<h3 id="added-1">Added</h3>
+
+<h3 id="added-2">Added</h3>
+
 <ul>
   <li>Initial release</li>
 </ul>

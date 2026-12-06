@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.1] - 2026-12-06
+
+- TAG: [v1.0.1][1.0.1t]
+- COVERAGE: 100.00% -- 29/29 lines in 2 files
+- BRANCH COVERAGE: 100.00% -- 4/4 branches in 2 files
+- 77.78% documented
+
+### Added
+
 - kettle-jem-template-20260720-005 - README Support & Community links now
   include RubyForum.
 - kettle-jem-template-20260726-001 - Projects now include YARD lint
@@ -77,8 +96,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -128,11 +145,13 @@ Please file a bug if you notice a violation of semantic versioning.
   setup-ruby Bundler install path for direct appraisal Gemfiles, avoiding rv
   lockfile parser failures on Git and path dependencies.
 
-### Security
-
 ## [1.0.0] - 2024-03-23
+
 ### Added
+
 - Initial release
 
-[Unreleased]: https://github.com/pboling/spyke-connection_lambda/v1.0.0...HEAD
+[Unreleased]: https://github.com/galtzo-floss/spyke-connection_lambda/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/galtzo-floss/spyke-connection_lambda/compare/v1.0.0...v1.0.1
+[1.0.1t]: https://github.com/galtzo-floss/spyke-connection_lambda/releases/tag/v1.0.1
 [1.0.0]: https://github.com/pboling/spyke-connection_lambda/compare/53dee360b49a8d8cf70535220c1793b312fa538d...v1.0.0
