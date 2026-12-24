@@ -1,9 +1,8 @@
 module Spyke
   module ConnectionLambda
-    VERSION: String
     module Version
       VERSION: String
     end
-    # See the writing guide of rbs: https://github.com/ruby/rbs#guides
+    VERSION: String
   end
 end

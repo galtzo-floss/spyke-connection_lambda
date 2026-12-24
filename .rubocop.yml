@@ -3,6 +3,8 @@
 inherit_mode:
   merge:
     - Exclude
+    # Merge Include too, so .duel.rb (a dotfile) is added to the defaults
+    - Include
 
 require:
   - rubocop-lts
@@ -35,6 +37,9 @@ Bundler/OrderedGems:
   Enabled: true
   TreatCommentsAsGroupSeparators: false
 AllCops:
+  # Duel's configuration is a dotfile, which RuboCop skips unless included
+  Include:
+    - .duel.rb
   Exclude:
     - certs/**/*
     - checksums/**/*
